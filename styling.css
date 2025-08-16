@@ -1,0 +1,118 @@
+h1{ margin-left: 50%;
+    background-color: black;
+    text-align: center;
+    
+    margin: 0;
+    padding: 0;
+    color: #ffff;
+    margin-bottom: 10px;
+}
+.mainbody{
+    margin-top: 20px;
+}
+#p1{ margin-bottom: 40px;
+    color: rgb(245, 209, 7);
+    text-align: center;
+    border-color: cadetblue;
+    border-width: 5rem;
+    background-color: rgb(241, 144, 184);
+   
+    font-size: 2rem;
+    
+}
+
+
+.div1{
+    margin-left: 35%;
+    width: 300px;
+    height: 100px;
+    background-color: rgb(152, 240, 247);
+    text-align: center;
+    padding: auto;
+    padding-top: 6px;
+    border-radius: 10px;
+    border-color: darksalmon;
+    border-width: 3px;
+    background: linear-gradient(skyblue, rgb(238, 238, 96));
+    
+    box-shadow: 10px 10px 40px 10px rgb(108, 247, 120);
+}
+h2{
+    margin-bottom: 8px;
+}
+#btn1:hover{
+    opacity: 0.5;
+
+}
+#btn1{
+    
+    color: rgb(247, 14, 189);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h3{
+    background-color: black;
+    color: white;
+    height: 5rem;
+    line-height: 5rem;
+
+}
+.choice{
+    display: flex;
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+
+}
+.choice:hover{
+    cursor: pointer;
+    
+    opacity: 0.8;
+}
+
+.div2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 3rem;
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 3rem;
+    gap: 5rem;
+
+}
+#user-score, #comp-score{ font-size: 4rem;
+
+}
+.msg-conatiner{
+    margin-top: 5rem;
+}
+
+#msg{
+    background-color: black;
+    color: #ffff;
+    font-size: 3rem;
+    display: inline;
+    padding:1rem;
+    border-radius: 1rem;
+}
